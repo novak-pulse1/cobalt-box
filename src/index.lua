@@ -1,0 +1,2 @@
+-- cobalt-box — minimal Lua helper module
+-- Author: @novak-pulse1
